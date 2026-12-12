@@ -1,0 +1,971 @@
+{
+  "seed": 42,
+  "sha256": "bd70bd50026a46041c0707b32809cf8e497e0d4e6e240895c8b24749d7902ac1",
+  "mean_delta": 0.06129637736715592,
+  "interval": [
+    -0.018400376207883776,
+    0.14941153596151055
+  ],
+  "rows": [
+    {
+      "period": 1,
+      "regime": 1,
+      "raw_ic": 0.5443051589462105,
+      "residual_ic": 0.3987666529628107,
+      "raw_exposure": 0.6972693680662546,
+      "residual_exposure": 1.1051219345596017e-16
+    },
+    {
+      "period": 2,
+      "regime": 1,
+      "raw_ic": 0.6054862831809241,
+      "residual_ic": 0.4268376315292392,
+      "raw_exposure": 0.7127726534930534,
+      "residual_exposure": 8.100757280963569e-17
+    },
+    {
+      "period": 3,
+      "regime": 1,
+      "raw_ic": 0.5588670985233168,
+      "residual_ic": 0.3844042711585684,
+      "raw_exposure": 0.738128709097869,
+      "residual_exposure": 6.80016370808496e-17
+    },
+    {
+      "period": 4,
+      "regime": 1,
+      "raw_ic": 0.5419055767286303,
+      "residual_ic": 0.4334114823498038,
+      "raw_exposure": 0.697469979507114,
+      "residual_exposure": -5.92831431187111e-17
+    },
+    {
+      "period": 5,
+      "regime": -1,
+      "raw_ic": -0.10400560006222291,
+      "residual_ic": 0.3253591706574517,
+      "raw_exposure": 0.7299965781476904,
+      "residual_exposure": 7.749079038267439e-17
+    },
+    {
+      "period": 6,
+      "regime": -1,
+      "raw_ic": -0.0602215580173113,
+      "residual_ic": 0.4324772497472194,
+      "raw_exposure": 0.7078216174529185,
+      "residual_exposure": 8.522023818825507e-17
+    },
+    {
+      "period": 7,
+      "regime": -1,
+      "raw_ic": 0.010856120623562485,
+      "residual_ic": 0.4123228035867064,
+      "raw_exposure": 0.6659368078361334,
+      "residual_exposure": -1.2840387426380219e-16
+    },
+    {
+      "period": 8,
+      "regime": -1,
+      "raw_ic": 0.059856220624673606,
+      "residual_ic": 0.47128923654707267,
+      "raw_exposure": 0.7010713986958694,
+      "residual_exposure": -2.9724002105632927e-17
+    },
+    {
+      "period": 9,
+      "regime": 1,
+      "raw_ic": 0.533922376915299,
+      "residual_ic": 0.35457593973266366,
+      "raw_exposure": 0.7082628814576198,
+      "residual_exposure": 8.335659679013011e-18
+    },
+    {
+      "period": 10,
+      "regime": 1,
+      "raw_ic": 0.56270269669663,
+      "residual_ic": 0.4356541739352659,
+      "raw_exposure": 0.6903884656340726,
+      "residual_exposure": 1.0234379054710384e-16
+    },
+    {
+      "period": 11,
+      "regime": 1,
+      "raw_ic": 0.5091861020678007,
+      "residual_ic": 0.3087456527294748,
+      "raw_exposure": 0.687728476208114,
+      "residual_exposure": 1.0316850179900056e-16
+    },
+    {
+      "period": 12,
+      "regime": 1,
+      "raw_ic": 0.5248542761586239,
+      "residual_ic": 0.36745297169968555,
+      "raw_exposure": 0.6953876843121527,
+      "residual_exposure": 1.2077932960091368e-16
+    },
+    {
+      "period": 13,
+      "regime": 1,
+      "raw_ic": 0.5430287003188924,
+      "residual_ic": 0.364924054711719,
+      "raw_exposure": 0.6847943364295555,
+      "residual_exposure": 8.793083934302855e-17
+    },
+    {
+      "period": 14,
+      "regime": 1,
+      "raw_ic": 0.5479856442849365,
+      "residual_ic": 0.4175877509750108,
+      "raw_exposure": 0.7132708958587441,
+      "residual_exposure": 1.504601049701849e-18
+    },
+    {
+      "period": 15,
+      "regime": 1,
+      "raw_ic": 0.5305121168012977,
+      "residual_ic": 0.43219991333237034,
+      "raw_exposure": 0.7335574999652865,
+      "residual_exposure": 1.472715579604785e-17
+    },
+    {
+      "period": 16,
+      "regime": 1,
+      "raw_ic": 0.600440449338326,
+      "residual_ic": 0.41674463049589444,
+      "raw_exposure": 0.6948456362350323,
+      "residual_exposure": -1.102920748286207e-16
+    },
+    {
+      "period": 17,
+      "regime": 1,
+      "raw_ic": 0.5628920321336903,
+      "residual_ic": 0.37943443816042394,
+      "raw_exposure": 0.7455838280459754,
+      "residual_exposure": -2.9305658672441813e-16
+    },
+    {
+      "period": 18,
+      "regime": -1,
+      "raw_ic": 0.035900843342703805,
+      "residual_ic": 0.41354859498438873,
+      "raw_exposure": 0.6606486998708909,
+      "residual_exposure": -2.756113165720163e-17
+    },
+    {
+      "period": 19,
+      "regime": -1,
+      "raw_ic": 0.09487660974010821,
+      "residual_ic": 0.4268642984922055,
+      "raw_exposure": 0.7087669534227039,
+      "residual_exposure": -2.795726361309696e-16
+    },
+    {
+      "period": 20,
+      "regime": 1,
+      "raw_ic": 0.5653805042278247,
+      "residual_ic": 0.3902034467049634,
+      "raw_exposure": 0.7103979155359688,
+      "residual_exposure": 7.528641178307318e-17
+    },
+    {
+      "period": 21,
+      "regime": 1,
+      "raw_ic": 0.5787482083134257,
+      "residual_ic": 0.43295636618184646,
+      "raw_exposure": 0.7455710911937524,
+      "residual_exposure": 2.531643135500392e-16
+    },
+    {
+      "period": 22,
+      "regime": 1,
+      "raw_ic": 0.5578177535305947,
+      "residual_ic": 0.39585506505627843,
+      "raw_exposure": 0.7313428677531831,
+      "residual_exposure": -2.481327963640086e-16
+    },
+    {
+      "period": 23,
+      "regime": 1,
+      "raw_ic": 0.5447504972277468,
+      "residual_ic": 0.365859176213069,
+      "raw_exposure": 0.7082532518182911,
+      "residual_exposure": 2.410407636922728e-16
+    },
+    {
+      "period": 24,
+      "regime": -1,
+      "raw_ic": 0.06382959810664562,
+      "residual_ic": 0.4035991511016789,
+      "raw_exposure": 0.6895415690585606,
+      "residual_exposure": 8.25157536051002e-17
+    },
+    {
+      "period": 25,
+      "regime": -1,
+      "raw_ic": 0.050376559739552663,
+      "residual_ic": 0.4326896965521839,
+      "raw_exposure": 0.6702281397449421,
+      "residual_exposure": -5.373280020710069e-17
+    },
+    {
+      "period": 26,
+      "regime": -1,
+      "raw_ic": -0.08138801542239357,
+      "residual_ic": 0.3408335648173868,
+      "raw_exposure": 0.7136862717825083,
+      "residual_exposure": -3.908499092842693e-16
+    },
+    {
+      "period": 27,
+      "regime": -1,
+      "raw_ic": -0.018338870431893688,
+      "residual_ic": 0.4175468616317959,
+      "raw_exposure": 0.7211091889099634,
+      "residual_exposure": -2.1026373174600076e-16
+    },
+    {
+      "period": 28,
+      "regime": -1,
+      "raw_ic": 0.034960832898143314,
+      "residual_ic": 0.3082554250602784,
+      "raw_exposure": 0.6663904548347332,
+      "residual_exposure": -3.4678313312409407e-17
+    },
+    {
+      "period": 29,
+      "regime": -1,
+      "raw_ic": 0.02342514916832409,
+      "residual_ic": 0.34684607606751183,
+      "raw_exposure": 0.7058401384313852,
+      "residual_exposure": 7.979242611090138e-17
+    },
+    {
+      "period": 30,
+      "regime": -1,
+      "raw_ic": -0.009455660618451316,
+      "residual_ic": 0.4365870731897021,
+      "raw_exposure": 0.7066509954392249,
+      "residual_exposure": -1.4635568983114256e-16
+    },
+    {
+      "period": 31,
+      "regime": -1,
+      "raw_ic": -0.07618840209335657,
+      "residual_ic": 0.3543612706807853,
+      "raw_exposure": 0.7762071182446003,
+      "residual_exposure": -2.9649905535566605e-18
+    },
+    {
+      "period": 32,
+      "regime": -1,
+      "raw_ic": 0.020598451093901043,
+      "residual_ic": 0.3144074934165935,
+      "raw_exposure": 0.7080828482497677,
+      "residual_exposure": 4.28634911562838e-17
+    },
+    {
+      "period": 33,
+      "regime": -1,
+      "raw_ic": -0.0050938343759375105,
+      "residual_ic": 0.3861820686896521,
+      "raw_exposure": 0.6915885195781746,
+      "residual_exposure": 6.097497955990936e-17
+    },
+    {
+      "period": 34,
+      "regime": -1,
+      "raw_ic": 0.007904976721963577,
+      "residual_ic": 0.38189579884220937,
+      "raw_exposure": 0.684004705236287,
+      "residual_exposure": -1.1843411752725869e-17
+    },
+    {
+      "period": 35,
+      "regime": 1,
+      "raw_ic": 0.6020164668496316,
+      "residual_ic": 0.4503174479716441,
+      "raw_exposure": 0.7264995543482297,
+      "residual_exposure": 2.3234684957736288e-17
+    },
+    {
+      "period": 36,
+      "regime": -1,
+      "raw_ic": -0.09506905632284801,
+      "residual_ic": 0.40449027211413463,
+      "raw_exposure": 0.7453567117364571,
+      "residual_exposure": 1.4375991184523621e-16
+    },
+    {
+      "period": 37,
+      "regime": -1,
+      "raw_ic": 0.05559128434760386,
+      "residual_ic": 0.4262474027489194,
+      "raw_exposure": 0.7194285859538276,
+      "residual_exposure": 6.375671231779671e-17
+    },
+    {
+      "period": 38,
+      "regime": -1,
+      "raw_ic": 0.090649451660574,
+      "residual_ic": 0.4221846909410104,
+      "raw_exposure": 0.7121147658435908,
+      "residual_exposure": 6.35952136979482e-17
+    },
+    {
+      "period": 39,
+      "regime": -1,
+      "raw_ic": -0.008745874954166157,
+      "residual_ic": 0.35213413482372025,
+      "raw_exposure": 0.719337903688761,
+      "residual_exposure": 7.802335841540467e-17
+    },
+    {
+      "period": 40,
+      "regime": -1,
+      "raw_ic": 0.011087234302603362,
+      "residual_ic": 0.3968319647996089,
+      "raw_exposure": 0.7444104113530876,
+      "residual_exposure": -3.830148433811067e-17
+    },
+    {
+      "period": 41,
+      "regime": -1,
+      "raw_ic": -0.015626840298225534,
+      "residual_ic": 0.36192624362492914,
+      "raw_exposure": 0.6714190713482717,
+      "residual_exposure": 1.2170366528600625e-16
+    },
+    {
+      "period": 42,
+      "regime": 1,
+      "raw_ic": 0.4930974788608762,
+      "residual_ic": 0.3826718074645274,
+      "raw_exposure": 0.6654961458062111,
+      "residual_exposure": -1.2638096077108333e-16
+    },
+    {
+      "period": 43,
+      "regime": 1,
+      "raw_ic": 0.6001724463605151,
+      "residual_ic": 0.40731030344781605,
+      "raw_exposure": 0.7535589992421011,
+      "residual_exposure": 1.9052959557896058e-16
+    },
+    {
+      "period": 44,
+      "regime": 1,
+      "raw_ic": 0.5666756297292193,
+      "residual_ic": 0.40880187557639525,
+      "raw_exposure": 0.7173705080456448,
+      "residual_exposure": 2.1949210270837712e-17
+    },
+    {
+      "period": 45,
+      "regime": 1,
+      "raw_ic": 0.5704676718630206,
+      "residual_ic": 0.3446380515339059,
+      "raw_exposure": 0.7497356327582937,
+      "residual_exposure": 5.917520539476972e-17
+    },
+    {
+      "period": 46,
+      "regime": 1,
+      "raw_ic": 0.5975533061478461,
+      "residual_ic": 0.4052542806031178,
+      "raw_exposure": 0.6899460835874914,
+      "residual_exposure": -8.09834439738941e-17
+    },
+    {
+      "period": 47,
+      "regime": 1,
+      "raw_ic": 0.5568101867798531,
+      "residual_ic": 0.45481438682652026,
+      "raw_exposure": 0.676852185071786,
+      "residual_exposure": -1.4025802130665914e-16
+    },
+    {
+      "period": 48,
+      "regime": 1,
+      "raw_ic": 0.4505343392704363,
+      "residual_ic": 0.29011966799631106,
+      "raw_exposure": 0.7487743741668103,
+      "residual_exposure": 2.6051301165785003e-16
+    },
+    {
+      "period": 49,
+      "regime": 1,
+      "raw_ic": 0.5317054633940377,
+      "residual_ic": 0.3502576695296614,
+      "raw_exposure": 0.662588392795916,
+      "residual_exposure": 1.2715639666655992e-17
+    },
+    {
+      "period": 50,
+      "regime": 1,
+      "raw_ic": 0.5573155257280635,
+      "residual_ic": 0.4196962188468761,
+      "raw_exposure": 0.7064670807008788,
+      "residual_exposure": -1.7251510691937205e-16
+    },
+    {
+      "period": 51,
+      "regime": 1,
+      "raw_ic": 0.5371895243280481,
+      "residual_ic": 0.320442227135857,
+      "raw_exposure": 0.6907896213056428,
+      "residual_exposure": -8.505175042310231e-17
+    },
+    {
+      "period": 52,
+      "regime": 1,
+      "raw_ic": 0.603451593906599,
+      "residual_ic": 0.45083523150257226,
+      "raw_exposure": 0.6770702562414821,
+      "residual_exposure": 5.887800355914239e-17
+    },
+    {
+      "period": 53,
+      "regime": 1,
+      "raw_ic": 0.5941830464782942,
+      "residual_ic": 0.4011151235013722,
+      "raw_exposure": 0.7422694262967451,
+      "residual_exposure": 1.0675725234385244e-16
+    },
+    {
+      "period": 54,
+      "regime": -1,
+      "raw_ic": -0.01078678651985022,
+      "residual_ic": 0.3927772530805898,
+      "raw_exposure": 0.7093449164631331,
+      "residual_exposure": 2.0472291323263597e-16
+    },
+    {
+      "period": 55,
+      "regime": -1,
+      "raw_ic": -0.04689563217369082,
+      "residual_ic": 0.36903521150235,
+      "raw_exposure": 0.6796062422470005,
+      "residual_exposure": 3.000947819954237e-17
+    },
+    {
+      "period": 56,
+      "regime": -1,
+      "raw_ic": -0.034319047989422105,
+      "residual_ic": 0.43996533294814383,
+      "raw_exposure": 0.7492602056839023,
+      "residual_exposure": -1.5114860313394958e-16
+    },
+    {
+      "period": 57,
+      "regime": -1,
+      "raw_ic": -0.01878687540972677,
+      "residual_ic": 0.36510450116112403,
+      "raw_exposure": 0.6843968114083243,
+      "residual_exposure": -1.7363828946386933e-16
+    },
+    {
+      "period": 58,
+      "regime": -1,
+      "raw_ic": 0.025473616373515258,
+      "residual_ic": 0.4464360715119057,
+      "raw_exposure": 0.7582945844750933,
+      "residual_exposure": 2.303977868382435e-16
+    },
+    {
+      "period": 59,
+      "regime": -1,
+      "raw_ic": 0.026707852309470103,
+      "residual_ic": 0.38054511716796846,
+      "raw_exposure": 0.6876343412112774,
+      "residual_exposure": 2.659785804393128e-16
+    },
+    {
+      "period": 60,
+      "regime": -1,
+      "raw_ic": -0.07187857642862698,
+      "residual_ic": 0.32091556572850805,
+      "raw_exposure": 0.7380892473702972,
+      "residual_exposure": 8.33397184088965e-17
+    },
+    {
+      "period": 61,
+      "regime": -1,
+      "raw_ic": 0.06546517183524261,
+      "residual_ic": 0.4570361892909921,
+      "raw_exposure": 0.6791556382739073,
+      "residual_exposure": -1.8429186153641593e-17
+    },
+    {
+      "period": 62,
+      "regime": -1,
+      "raw_ic": -0.040184002044467156,
+      "residual_ic": 0.3764966277403082,
+      "raw_exposure": 0.6896735896323076,
+      "residual_exposure": -1.9371210168861484e-16
+    },
+    {
+      "period": 63,
+      "regime": -1,
+      "raw_ic": 0.038713319036878184,
+      "residual_ic": 0.45577839753775035,
+      "raw_exposure": 0.6531720683250554,
+      "residual_exposure": 1.7249366776678848e-17
+    },
+    {
+      "period": 64,
+      "regime": 1,
+      "raw_ic": 0.6158299536661519,
+      "residual_ic": 0.4010364559606217,
+      "raw_exposure": 0.7445295005113054,
+      "residual_exposure": 2.5456920871566676e-16
+    },
+    {
+      "period": 65,
+      "regime": 1,
+      "raw_ic": 0.5576724185824287,
+      "residual_ic": 0.3948457205080056,
+      "raw_exposure": 0.7460405930873485,
+      "residual_exposure": -1.5081485497880993e-16
+    },
+    {
+      "period": 66,
+      "regime": 1,
+      "raw_ic": 0.49953799486660955,
+      "residual_ic": 0.3859211769019656,
+      "raw_exposure": 0.6993002209029653,
+      "residual_exposure": 2.294417729745018e-16
+    },
+    {
+      "period": 67,
+      "regime": 1,
+      "raw_ic": 0.5421531350348338,
+      "residual_ic": 0.3332161468460761,
+      "raw_exposure": 0.7318834960681886,
+      "residual_exposure": 1.463515967945284e-17
+    },
+    {
+      "period": 68,
+      "regime": 1,
+      "raw_ic": 0.5820166890743229,
+      "residual_ic": 0.37041167124079155,
+      "raw_exposure": 0.7297133926311642,
+      "residual_exposure": -2.3019873923094927e-16
+    },
+    {
+      "period": 69,
+      "regime": 1,
+      "raw_ic": 0.5444967166301847,
+      "residual_ic": 0.385739841553795,
+      "raw_exposure": 0.6477928255469207,
+      "residual_exposure": 5.144490813793252e-17
+    },
+    {
+      "period": 70,
+      "regime": 1,
+      "raw_ic": 0.5405015611284569,
+      "residual_ic": 0.2931877020855787,
+      "raw_exposure": 0.6948773056300036,
+      "residual_exposure": -3.998479891889703e-17
+    },
+    {
+      "period": 71,
+      "regime": 1,
+      "raw_ic": 0.6686967632973698,
+      "residual_ic": 0.47993466594073264,
+      "raw_exposure": 0.7180073432971745,
+      "residual_exposure": 1.5832796061180655e-16
+    },
+    {
+      "period": 72,
+      "regime": 1,
+      "raw_ic": 0.5680400893343259,
+      "residual_ic": 0.4050653896154402,
+      "raw_exposure": 0.7288716256487452,
+      "residual_exposure": 4.603635046473597e-17
+    },
+    {
+      "period": 73,
+      "regime": 1,
+      "raw_ic": 0.6173508594539938,
+      "residual_ic": 0.4675549728330315,
+      "raw_exposure": 0.6677837342727847,
+      "residual_exposure": 1.4215214376153538e-16
+    },
+    {
+      "period": 74,
+      "regime": 1,
+      "raw_ic": 0.5274196379959777,
+      "residual_ic": 0.4062702918921321,
+      "raw_exposure": 0.6728044548304353,
+      "residual_exposure": 1.7682121817872325e-17
+    },
+    {
+      "period": 75,
+      "regime": 1,
+      "raw_ic": 0.5994653273925264,
+      "residual_ic": 0.4068814097934421,
+      "raw_exposure": 0.6887983739433188,
+      "residual_exposure": 1.7810287856622373e-16
+    },
+    {
+      "period": 76,
+      "regime": 1,
+      "raw_ic": 0.5959306214513495,
+      "residual_ic": 0.4625740286003177,
+      "raw_exposure": 0.612774907257698,
+      "residual_exposure": -1.4800379127268818e-16
+    },
+    {
+      "period": 77,
+      "regime": -1,
+      "raw_ic": 0.09753975044167158,
+      "residual_ic": 0.37446949410549,
+      "raw_exposure": 0.6292813197515588,
+      "residual_exposure": 6.296000889490575e-17
+    },
+    {
+      "period": 78,
+      "regime": -1,
+      "raw_ic": 0.029193213257925087,
+      "residual_ic": 0.376518405760064,
+      "raw_exposure": 0.6847476728414471,
+      "residual_exposure": -1.5984166411656372e-16
+    },
+    {
+      "period": 79,
+      "regime": -1,
+      "raw_ic": -0.05227302525583618,
+      "residual_ic": 0.3586004288936544,
+      "raw_exposure": 0.7379115717987148,
+      "residual_exposure": 1.785262164543648e-16
+    },
+    {
+      "period": 80,
+      "regime": 1,
+      "raw_ic": 0.5028246980522005,
+      "residual_ic": 0.3020171335237058,
+      "raw_exposure": 0.7435376208030651,
+      "residual_exposure": -2.3466572479781136e-16
+    },
+    {
+      "period": 81,
+      "regime": 1,
+      "raw_ic": 0.5303352259469549,
+      "residual_ic": 0.38528828098089973,
+      "raw_exposure": 0.6919870143972032,
+      "residual_exposure": 1.192834342370388e-16
+    },
+    {
+      "period": 82,
+      "regime": 1,
+      "raw_ic": 0.612005466727408,
+      "residual_ic": 0.4324092489916554,
+      "raw_exposure": 0.7074384318736593,
+      "residual_exposure": -1.7524149665379457e-16
+    },
+    {
+      "period": 83,
+      "regime": 1,
+      "raw_ic": 0.5528945877176413,
+      "residual_ic": 0.4435009277880865,
+      "raw_exposure": 0.7229059567899592,
+      "residual_exposure": -2.0392225062223636e-16
+    },
+    {
+      "period": 84,
+      "regime": 1,
+      "raw_ic": 0.523928932543695,
+      "residual_ic": 0.3946057178413093,
+      "raw_exposure": 0.7247766138116933,
+      "residual_exposure": -2.1135241475852677e-16
+    },
+    {
+      "period": 85,
+      "regime": 1,
+      "raw_ic": 0.5720281336459294,
+      "residual_ic": 0.40776230847009415,
+      "raw_exposure": 0.7196194549414701,
+      "residual_exposure": 3.776310639268521e-17
+    },
+    {
+      "period": 86,
+      "regime": 1,
+      "raw_ic": 0.6399773330814787,
+      "residual_ic": 0.398517761308459,
+      "raw_exposure": 0.7254786704356501,
+      "residual_exposure": -1.7259838314690938e-16
+    },
+    {
+      "period": 87,
+      "regime": 1,
+      "raw_ic": 0.6228215869065212,
+      "residual_ic": 0.425495394393271,
+      "raw_exposure": 0.7133465697472122,
+      "residual_exposure": -3.373055408394414e-17
+    },
+    {
+      "period": 88,
+      "regime": 1,
+      "raw_ic": 0.5656845076056399,
+      "residual_ic": 0.43211902354470605,
+      "raw_exposure": 0.7021960002461967,
+      "residual_exposure": -6.938252312828493e-17
+    },
+    {
+      "period": 89,
+      "regime": 1,
+      "raw_ic": 0.585177168635207,
+      "residual_ic": 0.4217189079878665,
+      "raw_exposure": 0.6948701491006015,
+      "residual_exposure": -5.613503368099102e-18
+    },
+    {
+      "period": 90,
+      "regime": 1,
+      "raw_ic": 0.671651462794031,
+      "residual_ic": 0.3919981333125923,
+      "raw_exposure": 0.7162179279713747,
+      "residual_exposure": 4.242623247240447e-17
+    },
+    {
+      "period": 91,
+      "regime": 1,
+      "raw_ic": 0.5424411382348693,
+      "residual_ic": 0.40589828775875286,
+      "raw_exposure": 0.6806246558336042,
+      "residual_exposure": -2.1267500662893247e-16
+    },
+    {
+      "period": 92,
+      "regime": -1,
+      "raw_ic": 0.0840591562128468,
+      "residual_ic": 0.3821313570150779,
+      "raw_exposure": 0.7079402581100596,
+      "residual_exposure": 2.2306586484255184e-16
+    },
+    {
+      "period": 93,
+      "regime": -1,
+      "raw_ic": -0.04218313536817075,
+      "residual_ic": 0.3102354470605228,
+      "raw_exposure": 0.717200223910916,
+      "residual_exposure": -3.945820344761996e-17
+    },
+    {
+      "period": 94,
+      "regime": -1,
+      "raw_ic": -0.02608295647729419,
+      "residual_ic": 0.37741530461449574,
+      "raw_exposure": 0.7199878960714229,
+      "residual_exposure": -4.015974139629793e-17
+    },
+    {
+      "period": 95,
+      "regime": -1,
+      "raw_ic": 0.043180924232491466,
+      "residual_ic": 0.4298243313814597,
+      "raw_exposure": 0.6914993361585411,
+      "residual_exposure": 7.61354799354579e-17
+    },
+    {
+      "period": 96,
+      "regime": -1,
+      "raw_ic": 0.09712685696507739,
+      "residual_ic": 0.4067560750675007,
+      "raw_exposure": 0.6890945167016619,
+      "residual_exposure": 1.8136753345327342e-16
+    },
+    {
+      "period": 97,
+      "regime": -1,
+      "raw_ic": 0.0023835820398004424,
+      "residual_ic": 0.4025844731608129,
+      "raw_exposure": 0.6867194454177147,
+      "residual_exposure": 7.873958333167608e-17
+    },
+    {
+      "period": 98,
+      "regime": -1,
+      "raw_ic": -0.02605851176124179,
+      "residual_ic": 0.34911054567272964,
+      "raw_exposure": 0.7127032726760867,
+      "residual_exposure": -1.3051454603688895e-16
+    },
+    {
+      "period": 99,
+      "regime": -1,
+      "raw_ic": 0.0058636207068967425,
+      "residual_ic": 0.4142459360659563,
+      "raw_exposure": 0.7467892553758729,
+      "residual_exposure": -9.620545679460825e-17
+    },
+    {
+      "period": 100,
+      "regime": -1,
+      "raw_ic": 0.01829931443682707,
+      "residual_ic": 0.3924323603595596,
+      "raw_exposure": 0.6939466541602788,
+      "residual_exposure": -2.473088255808885e-16
+    },
+    {
+      "period": 101,
+      "regime": -1,
+      "raw_ic": -0.04519739108212313,
+      "residual_ic": 0.39108701207791197,
+      "raw_exposure": 0.6934842983866982,
+      "residual_exposure": 4.553439551822158e-17
+    },
+    {
+      "period": 102,
+      "regime": -1,
+      "raw_ic": -0.008492094356603962,
+      "residual_ic": 0.3674885276503072,
+      "raw_exposure": 0.7072176307841901,
+      "residual_exposure": -5.890757088951011e-17
+    },
+    {
+      "period": 103,
+      "regime": -1,
+      "raw_ic": -0.06393759930665896,
+      "residual_ic": 0.36566761852909474,
+      "raw_exposure": 0.7070698953561037,
+      "residual_exposure": 1.3262275438809265e-16
+    },
+    {
+      "period": 104,
+      "regime": 1,
+      "raw_ic": 0.5848909432327026,
+      "residual_ic": 0.49952332803697813,
+      "raw_exposure": 0.6885278215505019,
+      "residual_exposure": -8.519354661770987e-17
+    },
+    {
+      "period": 105,
+      "regime": 1,
+      "raw_ic": 0.606055178390871,
+      "residual_ic": 0.3902918921321348,
+      "raw_exposure": 0.6950551042667573,
+      "residual_exposure": 3.0481692428780795e-17
+    },
+    {
+      "period": 106,
+      "regime": 1,
+      "raw_ic": 0.5378281980910898,
+      "residual_ic": 0.4295283280925344,
+      "raw_exposure": 0.661313979015123,
+      "residual_exposure": 6.84424849982432e-17
+    },
+    {
+      "period": 107,
+      "regime": 1,
+      "raw_ic": 0.5811157901754463,
+      "residual_ic": 0.43259547328303644,
+      "raw_exposure": 0.7040600064600314,
+      "residual_exposure": -3.184321570074497e-16
+    },
+    {
+      "period": 108,
+      "regime": 1,
+      "raw_ic": 0.5426006955632839,
+      "residual_ic": 0.41097967755197273,
+      "raw_exposure": 0.7051346016123604,
+      "residual_exposure": -2.46836475692948e-16
+    },
+    {
+      "period": 109,
+      "regime": 1,
+      "raw_ic": 0.6099849998333314,
+      "residual_ic": 0.4588979877554195,
+      "raw_exposure": 0.6739490381487764,
+      "residual_exposure": -6.497228789753169e-17
+    },
+    {
+      "period": 110,
+      "regime": 1,
+      "raw_ic": 0.5415131279236435,
+      "residual_ic": 0.3647404971166346,
+      "raw_exposure": 0.6916821507087845,
+      "residual_exposure": -9.748079139346748e-17
+    },
+    {
+      "period": 111,
+      "regime": 1,
+      "raw_ic": 0.585134501494461,
+      "residual_ic": 0.4410822342470471,
+      "raw_exposure": 0.6883616847252305,
+      "residual_exposure": -9.310945525765495e-17
+    },
+    {
+      "period": 112,
+      "regime": 1,
+      "raw_ic": 0.5032095912176802,
+      "residual_ic": 0.324148046089401,
+      "raw_exposure": 0.7121117245317078,
+      "residual_exposure": 9.235888159062413e-17
+    },
+    {
+      "period": 113,
+      "regime": 1,
+      "raw_ic": 0.6043636040400449,
+      "residual_ic": 0.46555717285747616,
+      "raw_exposure": 0.6005318996577749,
+      "residual_exposure": -1.023225567522211e-16
+    },
+    {
+      "period": 114,
+      "regime": 1,
+      "raw_ic": 0.5863478483094257,
+      "residual_ic": 0.4192135468171868,
+      "raw_exposure": 0.6759502440873375,
+      "residual_exposure": 1.7253227228578923e-16
+    },
+    {
+      "period": 115,
+      "regime": 1,
+      "raw_ic": 0.5093847709418993,
+      "residual_ic": 0.49859931777019745,
+      "raw_exposure": 0.708675466663698,
+      "residual_exposure": -1.4597411893835416e-16
+    },
+    {
+      "period": 116,
+      "regime": 1,
+      "raw_ic": 0.5874825275836398,
+      "residual_ic": 0.454170824120268,
+      "raw_exposure": 0.7112455494662254,
+      "residual_exposure": 1.2810851693447237e-16
+    },
+    {
+      "period": 117,
+      "regime": 1,
+      "raw_ic": 0.5662080689785441,
+      "residual_ic": 0.4519019100212225,
+      "raw_exposure": 0.6626349352743841,
+      "residual_exposure": -9.005397395875353e-17
+    },
+    {
+      "period": 118,
+      "regime": 1,
+      "raw_ic": 0.606103623373593,
+      "residual_ic": 0.3755357281747575,
+      "raw_exposure": 0.7343607527358148,
+      "residual_exposure": -1.0392475023428414e-16
+    },
+    {
+      "period": 119,
+      "regime": -1,
+      "raw_ic": -0.013660596228846987,
+      "residual_ic": 0.3599919999111101,
+      "raw_exposure": 0.7160485022818017,
+      "residual_exposure": 9.615027752400244e-17
+    },
+    {
+      "period": 120,
+      "regime": 1,
+      "raw_ic": 0.5762664029600328,
+      "residual_ic": 0.38379048656096176,
+      "raw_exposure": 0.7455930098195672,
+      "residual_exposure": 3.0918217970920223e-16
+    }
+  ]
+}

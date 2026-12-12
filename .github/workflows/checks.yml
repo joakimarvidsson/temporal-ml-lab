@@ -8,4 +8,7 @@ jobs:
     steps:
       - uses: actions/checkout@v5
       - uses: astral-sh/setup-uv@v7
-      - run: uv run --with duckdb==2.0.1 --with scikit-learn==1.9.1 --python 3.12 python -m unittest
+      - run: uv sync --locked
+      - run: uv run --locked python -m unittest
+      - run: uv run --locked python publish.py
+      - run: git diff --exit-code -- reports

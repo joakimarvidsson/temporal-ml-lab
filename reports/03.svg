@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 340" font-family="sans-serif" font-size="14" fill="#102a43">
+<rect width="800" height="340" fill="#f8fafc"/>
+<text x="25" y="32" font-weight="bold">Brier loss · lower is better</text>
+<path d="M90 288H755" stroke="#cbd5e1"/><text x="20" y="293">0.014</text>
+<path d="M90 235H755" stroke="#cbd5e1"/><text x="20" y="240">0.017</text>
+<path d="M90 182H755" stroke="#cbd5e1"/><text x="20" y="187">0.020</text>
+<path d="M90 129H755" stroke="#cbd5e1"/><text x="20" y="134">0.023</text>
+<path d="M90 76H755" stroke="#cbd5e1"/><text x="20" y="81">0.026</text>
+<text x="90.0" y="316" text-anchor="middle">2014</text>
+<text x="256.2" y="316" text-anchor="middle">2015</text>
+<text x="422.5" y="316" text-anchor="middle">2016</text>
+<text x="588.8" y="316" text-anchor="middle">2017</text>
+<text x="755.0" y="316" text-anchor="middle">2018</text>
+<g stroke="#075985" stroke-width="2.5" stroke-dasharray="none"><path d="M260 27h28"/><polyline fill="none" points="90.00,233.78 256.25,191.46 422.50,140.45 588.75,167.25 755.00,203.82"/></g><text x="295" y="32" fill="#075985">expanding</text>
+<circle cx="90.00" cy="233.78" r="3" fill="#075985"/>
+<circle cx="256.25" cy="191.46" r="3" fill="#075985"/>
+<circle cx="422.50" cy="140.45" r="3" fill="#075985"/>
+<circle cx="588.75" cy="167.25" r="3" fill="#075985"/>
+<circle cx="755.00" cy="203.82" r="3" fill="#075985"/>
+<g stroke="#ae4008" stroke-width="2.5" stroke-dasharray="8 4"><path d="M430 27h28"/><polyline fill="none" points="90.00,192.82 256.25,199.23 422.50,160.34 588.75,192.61 755.00,233.37"/></g><text x="465" y="32" fill="#ae4008">rolling</text>
+<circle cx="90.00" cy="192.82" r="3" fill="#ae4008"/>
+<circle cx="256.25" cy="199.23" r="3" fill="#ae4008"/>
+<circle cx="422.50" cy="160.34" r="3" fill="#ae4008"/>
+<circle cx="588.75" cy="192.61" r="3" fill="#ae4008"/>
+<circle cx="755.00" cy="233.37" r="3" fill="#ae4008"/>
+</svg>

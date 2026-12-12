@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 510" font-family="sans-serif" font-size="14" fill="#102a43"><rect width="520" height="510" fill="#f8fafc"/>
+<path d="M70 50V440H460 M70 440L460 50" fill="none" stroke="#94a3b8"/>
+<text x="220" y="495">Predicted rate</text><text x="20" y="24">Observed rate</text>
+<text x="10" y="445.0">0.0%</text><text text-anchor="middle" x="70.0" y="462">0.0%</text>
+<text x="10" y="347.5">3.7%</text><text text-anchor="middle" x="167.5" y="462">3.7%</text>
+<text x="10" y="250.0">7.3%</text><text text-anchor="middle" x="265.0" y="462">7.3%</text>
+<text x="10" y="152.5">11.0%</text><text text-anchor="middle" x="362.5" y="462">11.0%</text>
+<text x="10" y="55.0">14.6%</text><text text-anchor="middle" x="460.0" y="462">14.6%</text>
+<text x="205" y="24" fill="#075985">frozen</text><polyline points="93.05,437.75 103.74,434.98 127.76,423.83 148.05,396.68 163.30,383.40 181.61,364.15 224.06,392.28 289.61,371.47 356.61,368.37 431.11,359.72" stroke="#075985" fill="none"/>
+<circle cx="93.05" cy="437.75" r="3" fill="#075985"/>
+<circle cx="103.74" cy="434.98" r="3" fill="#075985"/>
+<circle cx="127.76" cy="423.83" r="3" fill="#075985"/>
+<circle cx="148.05" cy="396.68" r="3" fill="#075985"/>
+<circle cx="163.30" cy="383.40" r="3" fill="#075985"/>
+<circle cx="181.61" cy="364.15" r="3" fill="#075985"/>
+<circle cx="224.06" cy="392.28" r="3" fill="#075985"/>
+<circle cx="289.61" cy="371.47" r="3" fill="#075985"/>
+<circle cx="356.61" cy="368.37" r="3" fill="#075985"/>
+<circle cx="431.11" cy="359.72" r="3" fill="#075985"/>
+<text x="325" y="24" fill="#ae4008">calibrated</text><polyline points="89.24,437.75 93.36,434.98 100.64,423.83 105.81,396.68 109.25,383.40 113.03,364.15 120.86,392.28 131.36,371.47 140.96,368.37 150.53,359.72" stroke="#ae4008" fill="none"/>
+<circle cx="89.24" cy="437.75" r="3" fill="#ae4008"/>
+<circle cx="93.36" cy="434.98" r="3" fill="#ae4008"/>
+<circle cx="100.64" cy="423.83" r="3" fill="#ae4008"/>
+<circle cx="105.81" cy="396.68" r="3" fill="#ae4008"/>
+<circle cx="109.25" cy="383.40" r="3" fill="#ae4008"/>
+<circle cx="113.03" cy="364.15" r="3" fill="#ae4008"/>
+<circle cx="120.86" cy="392.28" r="3" fill="#ae4008"/>
+<circle cx="131.36" cy="371.47" r="3" fill="#ae4008"/>
+<circle cx="140.96" cy="368.37" r="3" fill="#ae4008"/>
+<circle cx="150.53" cy="359.72" r="3" fill="#ae4008"/>
+</svg>

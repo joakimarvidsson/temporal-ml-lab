@@ -2,6 +2,8 @@
 
 [![Checks](https://github.com/joakimarvidsson/temporal-ml-lab/actions/workflows/checks.yml/badge.svg)](https://github.com/joakimarvidsson/temporal-ml-lab/actions/workflows/checks.yml)
 
+[**Read the six studies**](research.md) · [Results JSON](results.json) · [Calibration plot](reports/reliability.svg) · [Synthetic panel](panel.json)
+
 **Can a model beat a historical average and still systematically overpredict?** In five annual backtests on public SBA 7(a) loans, boosted trees improved both Brier score and log loss every year. In 2018 they still predicted 4.68% against an observed 1.74%. The Brier improvement that year was only 0.00012.
 
 ![Annual observed rate versus historical average and boosted trees](rates.svg)
@@ -10,7 +12,20 @@
 
 ## Reproduce
 
-Run `uv run experiment.py` from the repository root. The script downloads two SHA-256 checked September 2026 files (~574 MB), caches them locally and regenerates the report and SVG. Python 3.12, DuckDB, NumPy and scikit-learn versions are specified in the script. The published run used Python 3.12.13 on macOS with seed 42. Source removal or a changed digest stops reproduction. Do not commit the raw downloads.
+From a clean checkout with uv installed, run the following commands from the repository root.
+
+```sh
+uv sync --locked
+uv run --locked python -m unittest
+uv run --locked python experiment.py
+uv run --locked python studies.py
+uv run --locked python panel.py
+uv run --locked python publish.py
+```
+
+The first two commands check committed artifacts and synthetic edge cases without downloading SBA data. To explore the synthetic study only, run the last two commands using the committed annual aggregates. The standalone baseline command `uv run experiment.py` remains available.
+
+ The baseline downloads two SHA-256 checked September 2026 files (~574 MB), caches them locally and regenerates the report and SVG. Python 3.12, DuckDB, NumPy and scikit-learn versions are specified in the project and lockfile. The published run used Python 3.12.13 on macOS with seed 42. Source removal or a changed digest stops reproduction. Do not commit the raw downloads.
 
 ## What was available when?
 
@@ -25,6 +40,6 @@ The training history contains cohorts with higher event rates. Both forecasts ov
 
 This is a retrospective reconstruction from one revised snapshot. Approval values may have been amended later, historical reporting delays are unknown and filtering incomplete outcomes can change the sample. A genuine point-in-time replay requires archived vintages. Scores describe the funded population in these files. They do not support individual lending decisions or causal conclusions.
 
-## Checks
+## Outputs
 
-Run `uv run --with duckdb==2.0.1 --with scikit-learn==1.9.1 --python 3.12 python -m unittest` to check the time split and synthetic outcomes offline after environment setup.
+The [original baseline](report.md) retains its original input hashes and scores. The [research index](research.md) explains all six protocols, including a deliberate leakage control, temporal calibration, an ensemble and simulated factor removal. Plots and tables use committed aggregate results. No borrower-level records are published.
