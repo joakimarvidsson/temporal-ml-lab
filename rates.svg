@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 290" font-family="sans-serif" font-size="15"><rect width="700" height="290" fill="#fafafa"/>
+<path d="M75 240H640" stroke="#ddd"/><text x="10" y="245">0.0%</text><text x="75" y="270">2014</text>
+<path d="M75 195H640" stroke="#ddd"/><text x="10" y="200">2.5%</text><text x="215" y="270">2015</text>
+<path d="M75 150H640" stroke="#ddd"/><text x="10" y="155">5.0%</text><text x="355" y="270">2016</text>
+<path d="M75 105H640" stroke="#ddd"/><text x="10" y="110">7.5%</text><text x="495" y="270">2017</text>
+<path d="M75 60H640" stroke="#ddd"/><text x="10" y="65">10.0%</text><text x="635" y="270">2018</text>
+<text x="85" y="30" fill="#111827" font-weight="bold">Observed</text><polyline fill="none" stroke="#111827" stroke-width="3" points="92,212.41 232,206.96 372,201.04 512,204.28 652,208.66"/>
+<text x="290" y="30" fill="#b45309" font-weight="bold">Historical rate</text><polyline fill="none" stroke="#b45309" stroke-width="3" points="92,110.65 232,117.24 372,122.53 512,127.57 652,132.77"/>
+<text x="495" y="30" fill="#0369a1" font-weight="bold">Boosted trees</text><polyline fill="none" stroke="#0369a1" stroke-width="3" points="92,160.28 232,166.44 372,171.95 512,157.45 652,155.70"/>
+</svg>

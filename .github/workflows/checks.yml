@@ -1,0 +1,11 @@
+name: Checks
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  protocol:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: astral-sh/setup-uv@v7
+      - run: uv run --with duckdb==2.0.1 --with scikit-learn==1.9.1 --python 3.12 python -m unittest
