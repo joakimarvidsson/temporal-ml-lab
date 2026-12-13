@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 452" font-family="sans-serif" font-size="15" fill="#163046" role="img" aria-labelledby="title desc">
+<title id="title">A slower refit schedule lowered mean rank correlation at every horizon</title>
+<desc id="desc">Nine synthetic backtests. At the twelve-period horizon, refitting each period scored 0.049 while refitting every twelve scored minus 0.031.</desc>
+<rect width="880" height="452" fill="#f6f9fb"/>
+<text x="32" y="42" font-size="23" font-weight="bold">How often should we refit?</text>
+<text x="32" y="72">Mean cross-sectional rank correlation across 48 simulated paths</text>
+<rect x="34" y="99" width="15" height="15" fill="#075985"/><text x="57" y="112">Refit every period</text>
+<rect x="298" y="99" width="15" height="15" fill="#0e7665"/><text x="321" y="112">Refit every 4 periods</text>
+<rect x="562" y="99" width="15" height="15" fill="#b64406"/><text x="585" y="112">Refit every 12 periods</text>
+<path d="M94 398H855" stroke="#d7e0e8"/><text x="72" y="403" text-anchor="end">-0.05</text>
+<path d="M94 352H855" stroke="#65778a"/><text x="72" y="357" text-anchor="end">0.00</text>
+<path d="M94 306H855" stroke="#d7e0e8"/><text x="72" y="311" text-anchor="end">0.05</text>
+<path d="M94 260H855" stroke="#d7e0e8"/><text x="72" y="265" text-anchor="end">0.10</text>
+<path d="M94 214H855" stroke="#d7e0e8"/><text x="72" y="219" text-anchor="end">0.15</text>
+<path d="M94 168H855" stroke="#d7e0e8"/><text x="72" y="173" text-anchor="end">0.20</text>
+<text x="218" y="433" font-weight="bold" text-anchor="middle">1 period ahead</text>
+<rect x="119" y="174.28" width="56" height="177.72" fill="#075985"/>
+<text x="147" y="165.28" text-anchor="middle">0.193</text>
+<rect x="190" y="194.70" width="56" height="157.30" fill="#0e7665"/>
+<text x="218" y="185.70" text-anchor="middle">0.171</text>
+<rect x="261" y="245.93" width="56" height="106.07" fill="#b64406"/>
+<text x="289" y="236.93" text-anchor="middle">0.115</text>
+<text x="474" y="433" font-weight="bold" text-anchor="middle">4 periods ahead</text>
+<rect x="375" y="165.45" width="56" height="186.55" fill="#075985"/>
+<text x="403" y="156.45" text-anchor="middle">0.203</text>
+<rect x="446" y="192.63" width="56" height="159.37" fill="#0e7665"/>
+<text x="474" y="183.63" text-anchor="middle">0.173</text>
+<rect x="517" y="260.96" width="56" height="91.04" fill="#b64406"/>
+<text x="545" y="251.96" text-anchor="middle">0.099</text>
+<text x="730" y="433" font-weight="bold" text-anchor="middle">12 periods ahead</text>
+<rect x="631" y="306.87" width="56" height="45.13" fill="#075985"/>
+<text x="659" y="297.87" text-anchor="middle">0.049</text>
+<rect x="702" y="328.62" width="56" height="23.38" fill="#0e7665"/>
+<text x="730" y="319.62" text-anchor="middle">0.025</text>
+<rect x="773" y="352.00" width="56" height="28.44" fill="#b64406"/>
+<text x="801" y="398.44" text-anchor="middle">-0.031</text>
+</svg>

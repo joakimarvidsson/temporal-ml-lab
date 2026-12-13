@@ -89,6 +89,6 @@ class Reports(unittest.TestCase):
 
     def test_plot_format(self):
         paths = list(Path("reports").glob("*.svg"))
-        self.assertEqual(len(paths), 7)
+        self.assertEqual(len(paths), 8)
         for path in paths:
             self.assertTrue(ElementTree.parse(path).getroot().tag.endswith("svg"))

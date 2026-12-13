@@ -1,6 +1,6 @@
 [project]
 name = "temporal-ml-lab"
-version = "1.0.0"
+version = "1.1.0"
 description = "Retrospective machine learning experiments with delayed outcomes"
 requires-python = ">=3.12,<3.13"
 dependencies = ["duckdb==2.0.1", "numpy==2.5.4", "scikit-learn==1.9.1"]

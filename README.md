@@ -2,13 +2,17 @@
 
 [![Checks](https://github.com/joakimarvidsson/temporal-ml-lab/actions/workflows/checks.yml/badge.svg)](https://github.com/joakimarvidsson/temporal-ml-lab/actions/workflows/checks.yml)
 
-[**Read the six studies**](research.md) · [Results JSON](results.json) · [Calibration plot](reports/reliability.svg) · [Synthetic panel](panel.json)
+[**New · Regime changes and model decay**](REGIMES.md) · [Six original studies](research.md) · [Results JSON](results.json) · [Calibration plot](reports/reliability.svg) · [Synthetic panel](panel.json)
 
 **Can a model beat a historical average and still systematically overpredict?** In five annual backtests on public SBA 7(a) loans, boosted trees improved both Brier score and log loss every year. In 2018 they still predicted 4.68% against an observed 1.74%. The Brier improvement that year was only 0.00012.
 
 ![Annual observed rate versus historical average and boosted trees](rates.svg)
 
 [Full results and permutation importance](report.md) · [Experiment](experiment.py) · [SBA source](https://data.sba.gov/dataset/7a-504-foia)
+
+## Synthetic research
+
+[How often should we refit?](REGIMES.md) In 48 simulated panels, frequent retraining improved rankings at three forecast horizons. Removing a shared exposure helped at long horizons but hurt at short ones. [Inspect the paired intervals](reports/regimes.md) or run `uv run --locked python regimes.py` followed by `uv run --locked python regime_report.py`. No external datasets are required.
 
 ## Reproduce
 

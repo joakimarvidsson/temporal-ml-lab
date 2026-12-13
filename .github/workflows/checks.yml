@@ -11,4 +11,6 @@ jobs:
       - run: uv sync --locked
       - run: uv run --locked python -m unittest
       - run: uv run --locked python publish.py
+      - run: uv run --locked python regimes.py
+      - run: uv run --locked python regime_report.py
       - run: git diff --exit-code -- reports
