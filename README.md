@@ -43,3 +43,5 @@ This is a retrospective reconstruction from one revised snapshot. Approval value
 ## Outputs
 
 The [original baseline](report.md) retains its original input hashes and scores. The [research index](research.md) explains all six protocols, including a deliberate leakage control, temporal calibration, an ensemble and simulated factor removal. Plots and tables use committed aggregate results. No borrower-level records are published.
+
+For a separate exercise in monitoring a changing population, [Numerai Unity EDA](https://github.com/joakimarvidsson/numerai-unity-eda) simulates stable feature bins alongside changing coverage and missingness. [Compare the two periods](https://joakimarvidsson.github.io/research/#unity).
